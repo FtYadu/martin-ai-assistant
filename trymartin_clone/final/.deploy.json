@@ -1,0 +1,10 @@
+{
+  "DEPLOYPATH" : "/home/username/public_html/martin-ai-assistant/",
+  "task" :  [
+    "index.html",
+    "css",
+    "js",
+    "backend",
+    "assets"
+  ]
+}
